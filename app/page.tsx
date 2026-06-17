@@ -47,7 +47,7 @@ export default function UserDirectory() {
   }
 
   const isFavorite = (user: User) => {
-    return favorites.find((f) => f === user)
+    return favorites.find((f) => f.id === user.id)
   }
 
   return (
